@@ -1,0 +1,30 @@
+name: meep_env 
+channels: 
+  - conda-forge 
+dependencies: 
+  - python=3.10 
+ 
+  # --- Meep core --- 
+  - pymeep 
+ 
+  # --- MPI (CORRECT choice) --- 
+  - mpich 
+  - mpi4py 
+ 
+  # --- Scientific stack --- 
+  - numpy 
+  - scipy 
+  - matplotlib 
+  - h5py 
+ 
+  # --- Jupyter / VS Code --- 
+  - ipykernel 
+  - notebook 
+  - jupyterlab 
+  
+  # --- Utilities ---
+  - tqdm
+  - pip
+
+  # --- Optional: for exporting data ---
+  - xarray
