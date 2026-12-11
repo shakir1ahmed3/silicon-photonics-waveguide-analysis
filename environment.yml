@@ -1,0 +1,21 @@
+# Full environment, including Meep/MPB (Linux, macOS or WSL).
+# The analytical modules and tests only need: pip install -e ".[dev]"
+name: meep_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pymeep=1.31
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - h5py
+  - pytest
+  - jupyterlab
+  - ipykernel
+  - nbformat
+  - nbclient
+  - pip
+  - pip:
+      - -e .
